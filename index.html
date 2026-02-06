@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rose Day 🌹</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Question -->
+  <div id="question">
+    <h2>Will you accept my rose? 🌹</h2>
+    <button onclick="yesClicked()">Yes</button>
+    <button onclick="noClicked()">No</button>
+  </div>
+
+  <!-- YES clicked -->
+  <div id="yesPage" class="hidden">
+    <h2>No 😌 I won’t give you any.</h2>
+  </div>
+
+  <!-- NO clicked -->
+  <div id="noPage" class="hidden">
+    <p>
+      No… but I want to give you a rose.<br>
+      Because I know I’m your favourite girlfriend 😉
+    </p>
+    <button onclick="favClicked()">Yes, you are my favourite</button>
+  </div>
+
+  <!-- Favourite count -->
+  <div id="countPage" class="hidden">
+    <h2>How many favourite girlfriends do I have? 😏</h2>
+    <button onclick="goToRoses()">Okay, let it be</button>
+  </div>
+
+  <!-- Roses game -->
+  <div id="rosePage" class="hidden">
+    <h3>Okay… let it be 🌹</h3>
+    <div id="roses"></div>
+  </div>
+
+  <!-- Final -->
+  <div id="final" class="hidden">
+    <h1>Ohhh… so you found it na 😉🌹</h1>
+    <h2>I love you so much, Bikash ❤️</h2>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
